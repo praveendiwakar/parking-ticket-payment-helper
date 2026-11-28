@@ -17,7 +17,7 @@ while True:
         print("ERROR! invalid coin selected")
         continue
     
-    total_money_inserted = total_money_inserted + coins
+    total_inserted = total_inserted + coins
     coins_inserted = coins_inserted + 1
 
     if total_inserted >= ticket_price:
@@ -32,6 +32,6 @@ else:
 
 print("\n ---PAYMENT SUMMARY---")
 print(f"ticket price: {ticket_price}")
-print(f"total money inserted: {total_money_inserted}")
+print(f"total money inserted: {total_inserted}")
 print(f"total coins inserted: {coins_inserted}")
 print(f"change amount: {change_due}")
